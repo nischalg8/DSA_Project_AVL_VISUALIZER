@@ -5,8 +5,6 @@ An interactive web application for visualizing insertion and deletion operations
 ## Project Information
 
 **Project Title:** Visualization of Insertion and Deletion Operations in AVL Tree  
-**Made by:** Nischal Ghimire  
-**Roll No:** 080BCT050
 
 ## About AVL Trees
 
